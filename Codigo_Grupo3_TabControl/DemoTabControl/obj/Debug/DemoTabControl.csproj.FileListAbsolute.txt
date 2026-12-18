@@ -1,0 +1,10 @@
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\bin\Debug\DemoTabControl.exe.config
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\bin\Debug\DemoTabControl.exe
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\bin\Debug\DemoTabControl.pdb
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.csproj.AssemblyReference.cache
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.frmDemoTabControl.resources
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.Properties.Resources.resources
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.csproj.GenerateResource.cache
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.csproj.CoreCompileInputs.cache
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.exe
+C:\Users\FIEECEC\Downloads\Codigo_Grupo3_TabControl\DemoTabControl\obj\Debug\DemoTabControl.pdb

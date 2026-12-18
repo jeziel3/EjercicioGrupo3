@@ -1,0 +1,16 @@
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.frmTabControl.resources
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.csproj.GenerateResource.cache
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.AssemblyInfoInputs.cache
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.AssemblyInfo.cs
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.csproj.CoreCompileInputs.cache
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\bin\Debug\net10.0-windows\ejercicio3_grupoDP.exe
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\bin\Debug\net10.0-windows\ejercicio3_grupoDP.deps.json
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\bin\Debug\net10.0-windows\ejercicio3_grupoDP.runtimeconfig.json
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\bin\Debug\net10.0-windows\ejercicio3_grupoDP.dll
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\bin\Debug\net10.0-windows\ejercicio3_grupoDP.pdb
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.dll
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\refint\ejercicio3_grupoDP.dll
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.pdb
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ejercicio3_grupoDP.genruntimeconfig.cache
+C:\Users\FIEECEC\Documents\PDS_Silva_Jeziel\ejercicio3_grupoDP\obj\Debug\net10.0-windows\ref\ejercicio3_grupoDP.dll
